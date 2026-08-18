@@ -1,0 +1,6 @@
+{
+  "name": "Samsung Galaxy Shop - Venda de Celulares",
+  "description": "Landing page de vendas de celulares Samsung com canais de atendimento no Facebook, Instagram, WhatsApp, Mercado Livre, Google Forms e Shopee.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
